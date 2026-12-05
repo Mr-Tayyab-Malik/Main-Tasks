@@ -6,7 +6,7 @@
 html{
   scroll-behavior: smooth;
 }
-/* HEADER-STARTED */
+/* HEADER-STARTS */
 header{
     font-family: arial , sans-serif;
     color: white;
@@ -42,7 +42,7 @@ header h1{
 }
 /* HEADER-ENDED */
 
-/* MAIN-STARTED */
+/* MAIN-STARTS */
 /* Intro-section */
 .Intro-section{
     background-color: #1ABC9C;  
@@ -200,7 +200,7 @@ header h1{
   }
 /* MAIN-ENDED */
 
-/* FOOTER-STARTED */
+/* FOOTER-STARTS */
 footer{
     background-color: #2B3E51;
     width: 100%;
